@@ -12,9 +12,8 @@
     "remark-cli": "^12.0.0",
     "remark-frontmatter": "^5.0.0",
     "remark-preset-wooorm": "^11.0.0",
-    "xo": "^0.60.0"
+    "xo": "^5.0.0"
   },
-  "keywords": [],
   "license": "CC-BY-4.0",
   "name": "github",
   "prettier": {
@@ -41,20 +40,8 @@
     "format": "remark --frail --quiet --output -- . && prettier --log-level warn --write -- .",
     "test": "npm run format"
   },
+  "type": "module",
   "version": "0.0.0",
-  "xo": {
-    "overrides": [
-      {
-        "files": [
-          "sandbox-templates/mdx-evaluate-node/index.js"
-        ],
-        "rules": {
-          "new-cap": "off"
-        }
-      }
-    ],
-    "prettier": true
-  },
   "workspaces": [
     "sandbox-templates/*/"
   ]
