@@ -8,6 +8,8 @@
 
 /** @type {NextConfig} */
 const configuration = {
+  // Support this being loaded on CodeSandbox:
+  allowedDevOrigins: ['*.csb.app'],
   // Support MDX files as pages:
   pageExtensions: ['jsx', 'js', 'mdx', 'md', 'tsx', 'ts'],
   // Support loading `.md`, `.mdx`:
